@@ -77,7 +77,6 @@ Everything profiled for Elliptic is published on APIs.io rather than in this rep
 - [Elliptic Assets API](https://apis.io/apis/elliptic/elliptic-assets-api/) — The Assets API from Elliptic — 1 operation(s) for assets.
 - [Elliptic Count Analyses API](https://apis.io/apis/elliptic/elliptic-count-analyses-api/) — The Count Analyses API from Elliptic — 1 operation(s) for count analyses.
 - [Elliptic Criteria API](https://apis.io/apis/elliptic/elliptic-criteria-api/) — Retrieve all criteria related to triggering risk rules
-- [Elliptic Customers API](https://apis.io/apis/elliptic/elliptic-customers-api/) — The customers endpoints are used to manage customers which you have associated analysis with, via the `customer_reference` analysis subject attribute.…
 - [Elliptic Health API](https://apis.io/apis/elliptic/elliptic-health-api/) — Health check endpoints
 - [Elliptic Risk Rules API](https://apis.io/apis/elliptic/elliptic-risk-rules-api/) — Manage risk rules. Currently the same risk rules are used for Navigator and Lens
 - [Elliptic Sanctions API](https://apis.io/apis/elliptic/elliptic-sanctions-api/) — The Sanctions API from Elliptic — 1 operation(s) for sanctions.
@@ -89,10 +88,17 @@ Everything profiled for Elliptic is published on APIs.io rather than in this rep
 - [Elliptic Wallet Analyses API](https://apis.io/apis/elliptic/elliptic-wallet-analyses-api/) — Run blockchain analysis against one or more wallets. Get and update previously run analyses.
 - [Elliptic Wallet Analyses Count API](https://apis.io/apis/elliptic/elliptic-wallet-analyses-count-api/) — The Wallet Analyses Count API from Elliptic — 1 operation(s) for wallet analyses count.
 - [Elliptic Wallet Workflow API](https://apis.io/apis/elliptic/elliptic-wallet-workflow-api/) — The Wallet Workflow API from Elliptic — 2 operation(s) for wallet workflow.
+- [Elliptic Customers API](https://apis.io/apis/elliptic/elliptic-customers-api/) — The customers endpoints are used to manage customers which you have associated analysis with, via the `customer_reference` analysis subject attribute.…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Elliptic Webhooks](https://apis.io/asyncapis/elliptic/elliptic-webhooks/)
 
 #### Agentic access (1)
 
@@ -100,11 +106,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Elliptic Agentic Access](https://apis.io/agentic-access/elliptic/elliptic-agentic-access/)
 
-#### JSON-LD (1)
+#### JSON Schema (26)
+
+The data models the API reads and writes.
+
+- [AnalysisSubject](https://apis.io/schemas/elliptic/elliptic-analysis-subject/)
+- [Category](https://apis.io/schemas/elliptic/elliptic-category/)
+- [Contribution](https://apis.io/schemas/elliptic/elliptic-contribution/)
+- [Customer](https://apis.io/schemas/elliptic/elliptic-customer/)
+- [EvaluationDetailForGetAll](https://apis.io/schemas/elliptic/elliptic-evaluation-detail-for-get-all/)
+- [MaxRiskTrigger](https://apis.io/schemas/elliptic/elliptic-max-risk-trigger/)
+- [NodeLookupRequest](https://apis.io/schemas/elliptic/elliptic-node-lookup-request/)
+- [QueryPendingResponse](https://apis.io/schemas/elliptic/elliptic-query-pending-response/)
+- [QueryResponse](https://apis.io/schemas/elliptic/elliptic-query-response/)
+- [QuerySucceededResponse](https://apis.io/schemas/elliptic/elliptic-query-succeeded-response/)
+- [RiskGraphEntities](https://apis.io/schemas/elliptic/elliptic-risk-graph-entities/)
+- [RiskGraphEntity](https://apis.io/schemas/elliptic/elliptic-risk-graph-entity/)
+- [RiskRule](https://apis.io/schemas/elliptic/elliptic-risk-rule/)
+- [SanctionResponse](https://apis.io/schemas/elliptic/elliptic-sanction-response/)
+- [SummaryResult](https://apis.io/schemas/elliptic/elliptic-summary-result/)
+- [TransactionAnalysisBatchResponse](https://apis.io/schemas/elliptic/elliptic-transaction-analysis-batch-response/)
+- [TransactionAnalysisRequestBatch](https://apis.io/schemas/elliptic/elliptic-transaction-analysis-request-batch/)
+- [TransactionAnalysisType](https://apis.io/schemas/elliptic/elliptic-transaction-analysis-type/)
+- [TransactionLookupRequest](https://apis.io/schemas/elliptic/elliptic-transaction-lookup-request/)
+- [UsersResponse](https://apis.io/schemas/elliptic/elliptic-users-response/)
+- [WalletAnalysisResponse](https://apis.io/schemas/elliptic/elliptic-wallet-analysis-response/)
+- [WalletAnalysisSubject](https://apis.io/schemas/elliptic/elliptic-wallet-analysis-subject/)
+- [WalletAnalysisType](https://apis.io/schemas/elliptic/elliptic-wallet-analysis-type/)
+- [WalletAssertedLabel](https://apis.io/schemas/elliptic/elliptic-wallet-asserted-label/)
+- [WalletLookupRequest](https://apis.io/schemas/elliptic/elliptic-wallet-lookup-request/)
+- …and 1 more published on APIs.io
+
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Elliptic Context](https://apis.io/jsonld/elliptic/elliptic/)
+- [Elliptic Context](https://apis.io/jsonld/elliptic/elliptic-context/)
 
 #### Collections (15)
 
@@ -125,6 +163,19 @@ Postman and Open Collection request collections.
 - [AML API OAuth Assets Wallet Analyses API](https://apis.io/collections/elliptic/open-elliptic-wallet-analyses-api/)
 - [AML API OAuth Assets Wallet Analyses Count API](https://apis.io/collections/elliptic/open-elliptic-wallet-analyses-count-api/)
 - [AML API OAuth Assets Wallet Workflow API](https://apis.io/collections/elliptic/open-elliptic-wallet-workflow-api/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Elliptic Health Api Certification Overlay](https://apis.io/overlays/elliptic/elliptic-health-api-certification-overlay/)
+- [Elliptic Sanctions Api Certification Overlay](https://apis.io/overlays/elliptic/elliptic-sanctions-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Elliptic API Rules](https://apis.io/rules/elliptic/elliptic-rules/)
 
 #### Security (2)
 
@@ -163,25 +214,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.elliptic.co/)
 - [Documentation](https://developers.elliptic.co/docs)
+- [Getting started](https://developers.elliptic.co/docs/getting-started)
 - [Support](https://help.elliptic.co/)
 - [Blog](https://www.elliptic.co/blog)
-- [Terms of service](https://www.elliptic.co/terms-of-service)
+- [Trust centre](https://trust.elliptic.co/)
 - [Privacy policy](https://www.elliptic.co/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 31.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 55.6 |
-| Contract governance | 0.0 |
+| Discoverability | 78.6 |
+| Contract quality | 67.2 |
+| Contract governance | 13.6 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 34.5 |
-| Access clarity | 15.8 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 17.0 |
 
-**Agent readiness 30.6** — agent-ready
+**Agent readiness 30.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -204,8 +256,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.7** — Payments
+**Regulatory alignment 22.3** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/elliptic/](https://apis.io/providers/elliptic/).
 
