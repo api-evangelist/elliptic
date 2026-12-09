@@ -215,6 +215,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.elliptic.co/)
 - [Documentation](https://developers.elliptic.co/docs)
 - [Getting started](https://developers.elliptic.co/docs/getting-started)
+- [API reference](https://developers.elliptic.co/reference)
 - [Support](https://help.elliptic.co/)
 - [Blog](https://www.elliptic.co/blog)
 - [Trust centre](https://trust.elliptic.co/)
